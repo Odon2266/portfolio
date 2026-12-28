@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Home",
+    "projects": "Projects",
+    "about": "About",
+    "contact": "Contact",
+    "github": "GitHub"
+  },
+  "hero": {
+    "greeting": "Hey, I'm Odon.",
+    "headline": "I build reliable software.",
+    "subtitle": "Full-Stack Web Developer focused on practical, secure web applications, backend APIs, and clean interfaces.",
+    "ctaPrimary": "View Projects",
+    "ctaSecondary": "Get in Touch",
+    "status": "Open to opportunities"
+  },
+  "techStackTitle": "Tech stack",
+  "projectsTitle": "Featured projects",
+  "viewProject": "View Project",
+  "footer": {
+    "aboutTitle": "About",
+    "aboutText": "Master 1 Computer Science student at ENI Fianarantsoa holding a Professional Bachelor's Degree in General Computer Science. Focused on full-stack architectures, PostgreSQL, and dependable web systems.",
+    "experienceTitle": "Experience",
+    "contactTitle": "Contact",
+    "contactHeadline": "Let's build something useful.",
+    "contactBtn": "Contact"
+  }
+}

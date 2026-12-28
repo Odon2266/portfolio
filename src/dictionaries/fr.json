@@ -1,0 +1,28 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "projects": "Projets",
+    "about": "À propos",
+    "contact": "Contact",
+    "github": "GitHub"
+  },
+  "hero": {
+    "greeting": "Salut, je suis Odon.",
+    "headline": "Je conçois des logiciels fiables.",
+    "subtitle": "Développeur Web Full-Stack orienté applications concrètes et sécurisées, API backend et interfaces soignées.",
+    "ctaPrimary": "Voir les projets",
+    "ctaSecondary": "Me contacter",
+    "status": "Ouvert aux opportunités"
+  },
+  "techStackTitle": "Stack technique",
+  "projectsTitle": "Projets phares",
+  "viewProject": "Voir le projet",
+  "footer": {
+    "aboutTitle": "À propos",
+    "aboutText": "Étudiant en Master 1 Informatique à l'ENI Fianarantsoa, titulaire d'une Licence Professionnelle en Informatique Générale. Spécialisé en développement full-stack, PostgreSQL et systèmes web fiables.",
+    "experienceTitle": "Expérience",
+    "contactTitle": "Contact",
+    "contactHeadline": "Construisons quelque chose d'utile.",
+    "contactBtn": "Contact"
+  }
+}
