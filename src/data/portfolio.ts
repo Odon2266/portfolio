@@ -2,11 +2,15 @@ export type Locale = "en" | "fr";
 
 export interface ProjectItem {
   id: string;
+  slug: string;
+  number: string;
   title: Record<Locale, string>;
   description: Record<Locale, string>;
   stack: string[];
-  url: string;
   accent: string;
+  liveUrl?: string;
+  repoUrl?: string;
+  image?: string;
 }
 
 export interface ExperienceItem {
@@ -23,7 +27,7 @@ export const PROFILE = {
   location: "Madagascar",
   github: "https://github.com/Odon2266",
   linkedin: "https://www.linkedin.com/in/odon-fidinjanaharisoa-4a8a93285/",
-  avatar: "/images/avatar.jpg", // Place ta photo ici dans public/images/avatar.jpg
+  avatar: "/photo_cv.png",
 };
 
 export const TECH_STACK = [
@@ -44,45 +48,82 @@ export const TECH_STACK = [
 export const PROJECTS: ProjectItem[] = [
   {
     id: "ai-interview-simulator",
+    slug: "ai-interview-simulator",
+    number: "01",
     title: {
       en: "AI INTERVIEW SIMULATOR",
-      fr: "SIMULATEUR D'ENTRETIEN IA",
+      fr: "SIMULATION ENTRETIEN IA",
     },
     description: {
-      en: "Full-stack web application simulating technical and behavioral interviews with structured feedback.",
-      fr: "Application web full-stack simulant des entretiens techniques et comportementaux avec retours structurés.",
+      en: "Full-stack web application for practicing technical and behavioral interviews with AI-generated questions, structured feedback, and answer tracking.",
+      fr: "Application web full-stack pour s'entraîner aux entretiens techniques et comportementaux avec génération de questions, retours structurés et suivi.",
     },
     stack: ["React", "Django", "PostgreSQL"],
-    url: "https://simulateur-entretien-ia.vercel.app/",
     accent: "from-neutral-900 to-neutral-700",
+    liveUrl: "https://simulateur-entretien-ia.vercel.app/",
+    repoUrl: "https://github.com/Odon2266/simulateur-entretien-ia",
   },
   {
     id: "distributed-voting-system",
+    slug: "distributed-voting-system",
+    number: "02",
     title: {
       en: "DISTRIBUTED VOTING SYSTEM",
       fr: "SYSTÈME DE VOTE DISTRIBUÉ",
     },
     description: {
-      en: "Encrypted, anonymous distributed voting backend and API designed for data integrity and fault tolerance.",
-      fr: "Backend et API de vote distribué chiffré et anonyme, conçu pour l'intégrité des données et la tolérance aux pannes.",
+      en: "Encrypted, anonymous distributed voting backend and API designed for ballot integrity, node synchronization, and fault tolerance.",
+      fr: "Backend et API de vote distribué chiffré et anonyme, conçu pour l'intégrité des scrutins, la synchronisation des nœuds et la tolérance aux pannes.",
     },
     stack: ["React", "FastAPI", "PostgreSQL", "Tailscale"],
-    url: "https://github.com/Odon2266/systeme-vote-distribue",
     accent: "from-zinc-800 to-neutral-600",
+    repoUrl: "https://github.com/Odon2266/systeme-vote-distribue",
   },
   {
-    id: "employee-management-mtefop",
+    id: "hotel-flow",
+    slug: "hotel-flow",
+    number: "03",
     title: {
-      en: "EMPLOYEE MANAGEMENT SYSTEM",
-      fr: "GESTION DES EMPLOYÉS (MTEFOP)",
+      en: "HOTEL-FLOW",
+      fr: "HOTEL-FLOW",
     },
     description: {
-      en: "Web platform for attendance tracking, check-ins, leave management, and automated employee badge generation.",
-      fr: "Plateforme web de suivi de présence, pointage, gestion des congés et génération automatique de badges.",
+      en: "Hotel management web application centralizing bookings, room availability, check-in/check-out workflows, and daily operations.",
+      fr: "Application de gestion hôtelière centralisant les réservations, la disponibilité des chambres, les check-in/check-out et le suivi quotidien.",
     },
-    stack: ["Full-Stack", "PostgreSQL / MySQL", "Auth & Workflows"],
-    url: "https://github.com/Odon2266",
+    stack: ["Next.js", "PostgreSQL", "Tailwind CSS"],
     accent: "from-stone-800 to-neutral-700",
+  },
+  {
+    id: "energiai",
+    slug: "energiai",
+    number: "04",
+    title: {
+      en: "ENERGIAI",
+      fr: "ENERGIAI",
+    },
+    description: {
+      en: "Smart energy monitoring and analytics dashboard featuring real-time consumption visualization and optimization insights.",
+      fr: "Tableau de bord intelligent de suivi et d'analyse énergétique avec visualisation de la consommation et aide à l'optimisation.",
+    },
+    stack: ["Next.js", "Python", "Tailwind CSS"],
+    accent: "from-neutral-800 to-slate-700",
+    liveUrl: "https://energiai-dashboard.vercel.app/",
+  },
+  {
+    id: "load-balancing",
+    slug: "load-balancing",
+    number: "05",
+    title: {
+      en: "LOAD-BALANCING",
+      fr: "LOAD-BALANCING",
+    },
+    description: {
+      en: "Traffic distribution setup balancing requests across multiple backend instances to improve high availability and response times.",
+      fr: "Architecture de répartition de charge distribuant le trafic entre plusieurs instances serveur pour améliorer la disponibilité et les performances.",
+    },
+    stack: ["Docker", "Python", "Tailscale"],
+    accent: "from-zinc-900 to-neutral-700",
   },
 ];
 
