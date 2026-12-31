@@ -11,6 +11,7 @@ export interface ProjectItem {
   liveUrl?: string;
   repoUrl?: string;
   image?: string;
+  images?: string[];
 }
 
 export interface ExperienceItem {
@@ -62,6 +63,13 @@ export const PROJECTS: ProjectItem[] = [
     accent: "from-neutral-900 to-neutral-700",
     liveUrl: "https://simulateur-entretien-ia.vercel.app/",
     repoUrl: "https://github.com/Odon2266/simulateur-entretien-ia",
+    image: "/project/simulateur-entretien-ia/capture-1.png",
+    images: [
+      "/project/simulateur-entretien-ia/capture-1.png",
+      "/project/simulateur-entretien-ia/capture-2.png",
+      "/project/simulateur-entretien-ia/capture-3.png",
+      "/project/simulateur-entretien-ia/capture-4.png",
+    ],
   },
   {
     id: "distributed-voting-system",
@@ -78,6 +86,15 @@ export const PROJECTS: ProjectItem[] = [
     stack: ["React", "FastAPI", "PostgreSQL", "Tailscale"],
     accent: "from-zinc-800 to-neutral-600",
     repoUrl: "https://github.com/Odon2266/systeme-vote-distribue",
+    image: "/project/systeme-vote-distribue/capture-1.png",
+    images: [
+      "/project/systeme-vote-distribue/capture-1.png",
+      "/project/systeme-vote-distribue/capture-2.png",
+      "/project/systeme-vote-distribue/capture-3.png",
+      "/project/systeme-vote-distribue/capture-4.png",
+      "/project/systeme-vote-distribue/capture-5.png",
+      "/project/systeme-vote-distribue/capture-6.png",
+    ],
   },
   {
     id: "hotel-flow",
@@ -93,6 +110,14 @@ export const PROJECTS: ProjectItem[] = [
     },
     stack: ["Next.js", "PostgreSQL", "Tailwind CSS"],
     accent: "from-stone-800 to-neutral-700",
+    image: "/project/hotel-flow/capture-1.png",
+    images: [
+      "/project/hotel-flow/capture-1.png",
+      "/project/hotel-flow/capture-2.png",
+      "/project/hotel-flow/capture-3.png",
+      "/project/hotel-flow/capture-4.png",
+      "/project/hotel-flow/capture-5.png",
+    ],
   },
   {
     id: "energiai",
@@ -109,6 +134,8 @@ export const PROJECTS: ProjectItem[] = [
     stack: ["Next.js", "Python", "Tailwind CSS"],
     accent: "from-neutral-800 to-slate-700",
     liveUrl: "https://energiai-dashboard.vercel.app/",
+    image: "/project/energiai/capture-1.png",
+    images: ["/project/energiai/capture-1.png"],
   },
   {
     id: "load-balancing",
@@ -124,6 +151,8 @@ export const PROJECTS: ProjectItem[] = [
     },
     stack: ["Docker", "Python", "Tailscale"],
     accent: "from-zinc-900 to-neutral-700",
+    image: "/project/load-balancing/capture-1.jpeg",
+    images: ["/project/load-balancing/capture-1.jpeg"],
   },
 ];
 
