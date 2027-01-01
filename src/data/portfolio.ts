@@ -25,6 +25,7 @@ export const PROFILE = {
   shortName: "ODON",
   email: "odon.fidy@gmail.com",
   phone: "+261323920825",
+  whatsapp: "https://wa.me/261385997621",
   location: "Madagascar",
   github: "https://github.com/Odon2266",
   linkedin: "https://www.linkedin.com/in/odon-fidinjanaharisoa-4a8a93285/",

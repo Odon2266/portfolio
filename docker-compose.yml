@@ -1,0 +1,9 @@
+services:
+  portfolio:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: odon-portfolio
+    ports:
+      - "3001:3000"
+    restart: unless-stopped
